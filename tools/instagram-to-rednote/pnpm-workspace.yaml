@@ -1,0 +1,13 @@
+# Declares this tool as its own pnpm workspace root.
+#
+# It lives inside the TanStack AI monorepo but is deliberately not one of its
+# workspace packages: `tools/` is outside the root `packages/ | examples/ |
+# testing/ | codemods` globs, so Nx, sherif, and knip never see it. This file
+# stops the reverse leak — without it, running `pnpm install` or `pnpm test`
+# here walks up and installs the entire monorepo.
+packages: []
+
+# vitest needs esbuild's platform binary; sharp needs its install check.
+allowBuilds:
+  esbuild: true
+  sharp: true

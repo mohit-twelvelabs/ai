@@ -1,0 +1,43 @@
+{
+  "name": "instagram-to-rednote",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mirror your own Instagram posts (media + captions) to RedNote / Xiaohongshu",
+  "type": "module",
+  "bin": {
+    "ig2xhs": "./src/cli.ts"
+  },
+  "scripts": {
+    "ig2xhs": "tsx src/cli.ts",
+    "login": "tsx src/cli.ts login",
+    "fetch": "tsx src/cli.ts fetch",
+    "plan": "tsx src/cli.ts plan",
+    "publish": "tsx src/cli.ts publish",
+    "status": "tsx src/cli.ts status",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:integration": "vitest run --config vitest.integration.config.ts",
+    "test:types": "tsc --noEmit"
+  },
+  "dependencies": {
+    "playwright": "^1.56.0"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.34.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.8",
+    "tsx": "^4.20.6",
+    "typescript": "5.9.3",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp"
+    ]
+  }
+}

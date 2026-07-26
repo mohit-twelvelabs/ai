@@ -9,6 +9,7 @@
   "ignore": [
     "kiira.config.ts",
     "scripts/**",
+    "tools/**",
     "**/*.test-d.ts",
     "packages/ai-code-mode-skills/test-cli/**",
     ".claude/worktrees/**",

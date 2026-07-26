@@ -1,0 +1,11 @@
+# Runtime work directory: publish state, media cache, generated drafts, the
+# logged-in browser profile, and failure screenshots. All machine-local, and the
+# browser profile holds live session cookies — never commit it.
+.ig2xhs/
+
+# Selector overrides are per-user patches for whatever the creator studio looks
+# like today.
+selectors.json
+
+# Cookie exports used by `login --cookies`.
+*cookies*.json
